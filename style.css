@@ -1,0 +1,274 @@
+/* Styling Configurations & Themes */
+:root {
+    --accent-green: #2e7d32;
+    --dark-text: #1e293b;
+    --bg-light: #f8fafc;
+    --card-border: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--dark-text);
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.alt-bg {
+    background-color: var(--bg-light);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: var(--dark-text);
+}
+
+/* Header & Main Navigation Menu bar */
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--card-border);
+    position: sticky;
+    top: 0;
+    z-index: 900;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--accent-green);
+}
+
+.logo-link{
+	text-decoration: none;
+	color: inherit;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--accent-green);
+}
+
+/* Global Buttons UI Components */
+.btn-donate, .btn-primary {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-donate {
+    background-color: var(--accent-green);
+    color: white;
+}
+
+.btn-donate:hover {
+    background-color: #1b5e20;
+}
+
+.btn-primary {
+    background-color: #ffffff;
+    color: var(--dark-text);
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Hero Section Image Background Container */
+.hero-section {
+    background: url('https://images.unsplash.com/photo-1548767797-d8c844163c4c?q=80&w=1200') no-repeat center center/cover;
+    height: 70vh;
+    color: #ffffff;
+}
+
+.hero-overlay {
+    background-color: rgba(30, 41, 59, 0.65);
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    padding: 0 40px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+/* Programs Adaptive Responsive Layout Grid Layout */
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.program-card {
+    background-color: #ffffff;
+    border: 1px solid var(--card-border);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+}
+
+.program-card h3 {
+    margin-bottom: 12px;
+    color: var(--accent-green);
+}
+
+.donate-banner {
+    text-align: center;
+}
+
+.donate-banner p {
+    max-width: 600px;
+    margin: 10px auto 20px;
+}
+
+.donate-banner .btn-primary {
+    background-color: var(--accent-green);
+    color: white;
+}
+
+/* INTERACTIVE POPUP OVERLAY WINDOW CSS MECHANICS */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Control tracking properties to manage dynamic window pop open toggle triggers */
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+/* Layout state class injected on demand by Javascript runtime controllers */
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 460px;
+    position: relative;
+    box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1);
+}
+
+.close-modal-btn {
+    position: absolute;
+    top: 15px; right: 20px;
+    font-size: 2rem;
+    background: none; border: none;
+    cursor: pointer; color: #64748b;
+}
+
+.amount-selector {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.amt-btn {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid var(--card-border);
+    background: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.amt-btn:hover { border-color: var(--accent-green); }
+
+.amt-btn.active {
+    background-color: var(--accent-green);
+    color: white;
+    border-color: var(--accent-green);
+}
+
+#modal-checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#modal-checkout-form input {
+    padding: 12px;
+    border: 1px solid var(--card-border);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.btn-submit-payment {
+    background-color: var(--accent-green);
+    color: white; padding: 14px;
+    border: none; border-radius: 6px;
+    font-weight: bold; font-size: 1rem;
+    cursor: pointer; margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: var(--dark-text);
+    color: #94a3b8;
+    font-size: 0.9rem;
+}

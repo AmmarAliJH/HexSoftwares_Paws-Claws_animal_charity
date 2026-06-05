@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Claws Rescue Foundation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <a href="index.html" class="logo-link">
+				<div class="logo">🐾 Paws&Claws</div>
+			</a>
+            <ul class="nav-links">
+                <li><a href="#mission">Our Mission</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#donate">Ways to Give</a></li>
+            </ul>
+            <button id="nav-donate-btn" class="btn-donate">Donate Now</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="mission" class="hero-section">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h1>Giving Every Animal a Second Chance</h1>
+                    <p>We are dedicated to rescuing, rehabilitating, and rehoming abused and abandoned animals. Through your support, we provide medical care and shelter to those who need it most.</p>
+                    <button class="btn-primary open-modal-trigger">Support Our Mission</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="programs" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Our Active Programs</h2>
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <h3>Rescue &amp; Medical Care</h3>
+                        <p>Providing emergency field response, life-saving surgeries, and comprehensive veterinary rehabilitation for injured street animals.</p>
+                    </div>
+                    <div class="program-card">
+                        <h3>Shelter &amp; Foster Placement</h3>
+                        <p>Maintaining clean, safe, temporary living facilities and connecting sociable animals with loving temporary foster families.</p>
+                    </div>
+                    <div class="program-card">
+                        <h3>Community Adoption Drives</h3>
+                        <p>Hosting regular community matching events to clear shelter cages and match companion pets with responsible lifelong owners.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="donate" class="section-padding alt-bg">
+            <div class="container donate-banner">
+                <h2>How Your Donations Create Change</h2>
+                <p>Every contribution directly buys nourishing meals, surgical antibiotics, and reliable containment crates. We guarantee 100% transparency in allocation tracking.</p>
+                <button class="btn-primary open-modal-trigger">Make a Contribution</button>
+            </div>
+        </section>
+    </main>
+
+    <div id="donation-modal" class="modal-overlay">
+        <div class="modal-box">
+            <button class="close-modal-btn">&times;</button>
+            <h3>Choose a Donation Amount</h3>
+            <p>Your support immediately funds operational animal rescue expenses.</p>
+            
+            <div class="amount-selector">
+                <button class="amt-btn" data-amount="10">$10</button>
+                <button class="amt-btn active" data-amount="25">$25</button>
+                <button class="amt-btn" data-amount="50">$50</button>
+                <button class="amt-btn" data-amount="100">$100</button>
+            </div>
+
+            <form id="modal-checkout-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <button type="submit" class="btn-submit-payment">Process Payment of <span id="checkout-total">$25</span></button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Paws & Claws Foundation. Built for semantic layout optimization.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
